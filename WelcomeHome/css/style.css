@@ -507,3 +507,8 @@ body {
   text-align: right;
   border-top: 1px solid #ccc8b8;
 }
+
+.logo-image img {
+  max-width: 100%;
+  height: auto;
+}
