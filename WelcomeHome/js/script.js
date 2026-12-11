@@ -36,12 +36,29 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentLang = "en";
   const langToggle = document.getElementById("langToggle");
   const translatableEls = document.querySelectorAll("[data-en]");
+  const gameLogo = document.getElementById("gameLogo");
 
   langToggle.addEventListener("click", () => {
     currentLang = currentLang === "en" ? "zh" : "en";
+
     translatableEls.forEach((el) => {
-      el.textContent = el.getAttribute(`data-${currentLang}`);
+      if (el.tagName !== "IMG") {
+        el.textContent = el.getAttribute(`data-${currentLang}`);
+      }
     });
+
+    if (gameLogo) {
+      gameLogo.src = gameLogo.getAttribute(`data-${currentLang}`);
+      gameLogo.alt = gameLogo.getAttribute(`data-alt-${currentLang}`);
+      // Adjust dimensions if the two logo files have different aspect ratios
+      if (currentLang === "zh") {
+        gameLogo.width = 500;
+        gameLogo.height = 280;
+      } else {
+        gameLogo.width = 400;
+        gameLogo.height = 300;
+      }
+    }
   });
 
   // 3. Retro XP Modal System
