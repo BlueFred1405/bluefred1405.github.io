@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Page Not Found / Build Incomplete | Welcome to Happydale!</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Page-specific styling for the 2005 fake 404 error window */
+    .error-hero {
+      padding: 18px 20px;
+    }
+
+    .error-code-banner {
+      display: inline-block;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+      font-weight: bold;
+      background: #ffe3e3;
+      color: #8b1e1e;
+      border: 1px solid #d98282;
+      padding: 3px 10px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+
+    .error-title {
+      font-size: 26px;
+    }
+
+    .error-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+      align-items: start;
+      margin-top: 14px;
+    }
+
+    @media (max-width: 720px) {
+      .error-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .diagnostic-box {
+      background: #f5f9f2;
+      border: 1px solid #9ec488;
+      border-radius: 4px;
+      padding: 10px 12px;
+      margin: 12px 0;
+      font-size: 12px;
+    }
+
+    .diagnostic-row {
+      margin-bottom: 5px;
+      word-break: break-word;
+    }
+
+    .diagnostic-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .status-tag {
+      font-family: "Courier New", monospace;
+      font-size: 11px;
+      font-weight: bold;
+      background: #fff3bf;
+      color: #664d03;
+      border: 1px solid #e6c24c;
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+
+    .action-links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .action-links-row a.xp-btn {
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .error-log-console {
+      background: #172118;
+      color: #c8f2c2;
+      font-family: "Courier New", monospace;
+      font-size: 11.5px;
+      line-height: 1.55;
+      padding: 10px 12px;
+      border-radius: 4px;
+      border: 1px inset #556b54;
+      white-space: pre-wrap;
+    }
+
+    .error-log-console .warn-line {
+      color: #ffe066;
+    }
+
+    .error-log-console .err-line {
+      color: #ff8787;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top 2005 Publisher Utility Bar -->
+  <div class="publisher-bar">
+    <div class="publisher-left">
+      <span class="badge-2005">HTTP 404 / BUILD NOTICE</span>
+      <span>SHENZHEN INTERACTIVE / 深圳市互動軟體 &copy; 2005</span>
+    </div>
+    <div class="publisher-right">
+      <a href="index.html" class="xp-btn small-btn" style="text-decoration: none;"
+         data-en="← Portal Home" data-zh="← 返回首頁">← Portal Home</a>
+      <a href="forum.html" class="xp-btn small-btn" style="text-decoration: none;"
+         data-en="Archive Forum" data-zh="討論區存檔">Archive Forum</a>
+      <button id="langToggle" class="xp-btn small-btn">語言: EN / 繁中</button>
+    </div>
+  </div>
+
+  <!-- Scrolling News Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">SYSTEM NOTICE:</div>
+    <marquee behavior="scroll" direction="left" scrollamount="4">
+      ★ NOTICE: Requested page or sub-module was not included in the v1.0.4 public release or has been archived offline. ★ Return to Happydale Acres or visit the Archive Forum. ★
+    </marquee>
+  </div>
+
+  <!-- Main Centered Portal Container -->
+  <div class="page-wrapper">
+    <header class="hero-box error-hero">
+      <div class="error-code-banner">ERROR 404 // RESOURCE_UNAVAILABLE</div>
+      <h1 class="game-title error-title"
+          data-en="Page Not Found or Under Construction"
+          data-zh="找不到頁面或內容尚在建置中">
+        Page Not Found or Under Construction
+      </h1>
+      <p class="game-subtitle"
+         data-en="Happydale Acres v1.0.4 — Requested Web Document Missing From Snapshot"
+         data-zh="快樂谷莊園 v1.0.4 — 存檔中找不到您請求的網頁文件">
+        Happydale Acres v1.0.4 — Requested Web Document Missing From Snapshot
+      </p>
+    </header>
+
+    <main class="error-grid">
+      <!-- Left Card: Explanation & Navigation -->
+      <section class="window-card">
+        <div class="window-titlebar">
+          <span>⚠️ <span data-en="Document Status Report" data-zh="文件狀態說明">Document Status Report</span></span>
+          <span class="window-controls">_ □ ×</span>
+        </div>
+        <div class="window-body">
+          <p class="lead-text"
+             data-en="The page you tried to open does not exist on this server yet, was removed during the November 2005 archive freeze, or belongs to an incomplete resident file."
+             data-zh="您嘗試開啟的頁面尚未建立、已於 2005 年 11 月存檔凍結時移除，或屬於尚未完成的居民檔案。">
+            The page you tried to open does not exist on this server yet, was removed during the November 2005 archive freeze, or belongs to an incomplete resident file.
+          </p>
+
+          <div class="diagnostic-box">
+            <div class="diagnostic-row">
+              <strong>Requested Path:</strong> <code id="requestedPath">[checking...]</code>
+            </div>
+            <div class="diagnostic-row">
+              <strong>Archive Status:</strong> <span class="status-tag" id="statusLabel">INCOMPLETE / UNPUBLISHED</span>
+            </div>
+            <div class="diagnostic-row">
+              <strong>Publisher Note:</strong>
+              <span data-en="Shenzhen Interactive is not responsible for broken links pointing to unshipped v1.0.4 subpages."
+                    data-zh="深圳市互動軟體不對指向尚未發佈之 v1.0.4 子頁面的無效連結負責。">
+                Shenzhen Interactive is not responsible for broken links pointing to unshipped v1.0.4 subpages.
+              </span>
+            </div>
+          </div>
+
+          <div class="action-links-row">
+            <a href="index.html" class="xp-btn primary-cta">
+              <span data-en="Return to Happydale Portal" data-zh="返回快樂谷首頁">Return to Happydale Portal</span>
+            </a>
+            <a href="forum.html" class="xp-btn secondary-cta">
+              <span data-en="Go to Archive Forum" data-zh="前往討論區存檔">Go to Archive Forum</span>
+            </a>
+            <button id="goBackBtn" class="xp-btn">
+              <span data-en="← Previous Page" data-zh="← 上一頁">← Previous Page</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Card: Retro Loader / Diagnostics Log -->
+      <aside class="window-card">
+        <div class="window-titlebar">
+          <span><span>IE6_Fetch_Log.txt</span></span>
+          <span class="window-controls">X</span>
+        </div>
+        <div class="window-body">
+          <div class="error-log-console" id="fetchLogBox"></div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>
+        &copy; 2005 Shenzhen Interactive (深圳市互動軟體). All Rights Reserved. |
+        HTTP 404 — Happydale Acres Web Portal.
+      </p>
+      <p class="footer-sub">
+        Happydale Acres v1.0.4 — A Forever Home That Never Closes.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const requestedPathEl = document.getElementById("requestedPath");
+      const statusLabelEl = document.getElementById("statusLabel");
+      const fetchLogBox = document.getElementById("fetchLogBox");
+      const goBackBtn = document.getElementById("goBackBtn");
+
+      const params = new URLSearchParams(window.location.search);
+      const rawTarget = params.get("target");
+
+      // Normalize the intended path so it shows cleanly (e.g., /WelcomeHome/residents/resident_ox.html)
+      let displayPath = window.location.pathname || "/unknown";
+      if (rawTarget) {
+        const cleanTarget = rawTarget.replace(/^\/+/, "");
+        const baseDir = window.location.pathname.replace(/[^/]*$/, "");
+        displayPath = baseDir ? `${baseDir}${cleanTarget}` : `/${cleanTarget}`;
+      }
+
+      requestedPathEl.textContent = displayPath;
+
+      const isResidentSubpage = displayPath.toLowerCase().includes("/residents/");
+      if (isResidentSubpage) {
+        statusLabelEl.textContent = "RESIDENT DOSSIER PENDING";
+      }
+
+      fetchLogBox.innerHTML =
+        `[GET] ${displayPath}\n` +
+        `<span class="err-line">[ERR] 404 NOT FOUND (v1.0.4_snapshot)</span>\n` +
+        `<span class="warn-line">[WARN] Target module either not compiled or sealed.</span>\n` +
+        `[SYS] Fallback route available: index.html`;
+
+      goBackBtn.addEventListener("click", () => {
+        if (window.history.length > 1) {
+          window.history.back();
+        } else {
+          window.location.href = "index.html";
+        }
+      });
+
+      // Bilingual Header Toggle
+      let currentLang = "en";
+      const langToggle = document.getElementById("langToggle");
+      const translatableEls = document.querySelectorAll("[data-en]");
+
+      if (langToggle) {
+        langToggle.addEventListener("click", () => {
+          currentLang = currentLang === "en" ? "zh" : "en";
+          translatableEls.forEach((el) => {
+            el.textContent = el.getAttribute(`data-${currentLang}`);
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>
