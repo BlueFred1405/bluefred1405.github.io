@@ -1,0 +1,304 @@
+/* =========================================================
+   SHENZHEN INTERACTIVE ARCHIVE FORUM (EXTENDS style.css)
+   ========================================================= */
+
+.forum-hero {
+  padding: 18px 20px;
+}
+
+.forum-main-title {
+  font-size: 28px;
+}
+
+.board-stats-bar {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed #8bc26d;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 11.5px;
+  color: #36592b;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding: 8px;
+  background: #f0f7ea;
+  border: 1px solid #b5d6a3;
+  border-radius: 4px;
+}
+
+.filter-label {
+  font-weight: bold;
+  font-size: 12px;
+  margin-right: 4px;
+}
+
+.filter-btn.active {
+  background: linear-gradient(180deg, #a6f279 0%, #5bb82a 100%);
+  border-color: #2f6e0e;
+  color: #102b03;
+}
+
+/* Classic 2005 Forum Table */
+.forum-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border: 1px solid #8ab874;
+  font-size: 12.5px;
+}
+
+.forum-table th {
+  background: linear-gradient(180deg, #e7f5de 0%, #cce8ba 100%);
+  color: #1f4710;
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 2px solid #6ba64e;
+  font-size: 12px;
+}
+
+.forum-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #dcebd3;
+  vertical-align: middle;
+}
+
+.thread-row:hover {
+  background: #f7fcf2;
+}
+
+.thread-row.pinned {
+  background: #fffdf0;
+}
+
+.thread-link {
+  font-weight: bold;
+  color: #1c590c;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.thread-link:hover {
+  text-decoration: underline;
+  color: #0e3804;
+}
+
+.thread-sub {
+  font-size: 11px;
+  color: #60705d;
+  margin-top: 2px;
+}
+
+.date-cell {
+  font-size: 11.5px;
+}
+
+.muted {
+  color: #6f7d6c;
+  font-size: 11px;
+}
+
+/* Category Pills */
+.tag-pill {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: bold;
+  padding: 1px 5px;
+  border-radius: 3px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.tag-pill.sticky {
+  background: #ffd43b;
+  color: #4a3800;
+  border: 1px solid #cfa300;
+}
+
+.tag-pill.bug {
+  background: #ffe3e3;
+  color: #8b1e1e;
+  border: 1px solid #d98282;
+}
+
+.tag-pill.general {
+  background: #d3f9d8;
+  color: #1b5e20;
+  border: 1px solid #74c476;
+}
+
+/* Thread Reader View */
+.hidden {
+  display: none !important;
+}
+
+.thread-nav-top,
+.thread-nav-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.thread-nav-bottom {
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
+.locked-badge {
+  background: #f1f0f5;
+  border: 1px solid #9d98ab;
+  color: #474157;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 3px;
+}
+
+.active-thread-title {
+  font-size: 18px;
+  color: #1e4d0f;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #8ab874;
+  margin-bottom: 12px;
+}
+
+/* Individual Forum Post Cards */
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.post-box {
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  border: 1px solid #98c282;
+  background: #ffffff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+@media (max-width: 640px) {
+  .post-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+.post-author-col {
+  background: #f2f8ed;
+  border-right: 1px solid #cbe0bf;
+  padding: 10px;
+  font-size: 11.5px;
+}
+
+.post-author-col.staff {
+  background: #fffbe6;
+  border-right-color: #e3c866;
+}
+
+.author-name {
+  font-weight: bold;
+  font-size: 13px;
+  color: #1c470e;
+  margin-bottom: 3px;
+}
+
+.author-rank {
+  display: inline-block;
+  font-size: 10.5px;
+  background: #dcefd1;
+  color: #2c5c19;
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.post-author-col.staff .author-rank {
+  background: #ffd43b;
+  color: #473600;
+}
+
+.author-meta {
+  color: #5b6b58;
+  line-height: 1.45;
+}
+
+.post-body-col {
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.post-header-meta {
+  font-size: 11px;
+  color: #6b7a68;
+  border-bottom: 1px dashed #d5e6cc;
+  padding-bottom: 5px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.post-text {
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #1f2b1d;
+}
+
+.post-text p {
+  margin-bottom: 8px;
+}
+
+.post-text code,
+.post-quote {
+  font-family: "Courier New", monospace;
+  font-size: 11.5px;
+}
+
+.post-quote {
+  background: #f6f8f4;
+  border-left: 3px solid #6ba64e;
+  padding: 6px 10px;
+  margin: 8px 0;
+  color: #364734;
+}
+
+.post-sig {
+  margin-top: 10px;
+  padding-top: 6px;
+  border-top: 1px dotted #c5d9ba;
+  font-size: 11px;
+  color: #6a7867;
+  font-style: italic;
+}
+
+/* Hidden Inspectable Artifact / Evidence Snippet inside Posts */
+.clue-trigger {
+  display: inline-block;
+  margin-top: 6px;
+  background: #fff4e6;
+  border: 1px dashed #d97706;
+  color: #7c2d12;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-family: "Courier New", monospace;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.clue-trigger:hover {
+  background: #ffe8cc;
+}
