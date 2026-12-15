@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shenzhen Interactive Community Board [ARCHIVED] | Welcome to Happydale!</title>
+  <link rel="stylesheet" href="/WelcomeHome/css/style.css" />
+  <link rel="stylesheet" href="/WelcomeHome/css/forum.css" />
+</head>
+<body>
+  <!-- Top 2005 Publisher Utility Bar -->
+  <div class="publisher-bar">
+    <div class="publisher-left">
+      <span class="badge-2005">ARCHIVE SNAPSHOT</span>
+      <span>SHENZHEN INTERACTIVE / 深圳市互動軟體 &copy; 2005</span>
+    </div>
+    <div class="publisher-right">
+      <a href="/index.html" class="xp-btn small-btn" style="text-decoration:none;">← Portal Home</a>
+      <button id="langToggle" class="xp-btn small-btn">語言: EN / 繁中</button>
+      <button id="archiveNoticeBtn" class="xp-btn small-btn">Archive_Info.txt</button>
+    </div>
+  </div>
+
+  <!-- Scrolling News Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">BOARD STATUS:</div>
+    <marquee behavior="scroll" direction="left" scrollamount="4">
+      ★ READ-ONLY ARCHIVE: Posting and registration were permanently disabled following the v1.0.4 build freeze (Nov 2005). ★ Please do not share local files from \Happydale\Data\ on public threads. ★
+    </marquee>
+  </div>
+
+  <!-- Main Centered Portal Container -->
+  <div class="page-wrapper">
+    <!-- Forum Header Banner -->
+    <header class="hero-box forum-hero">
+      <div class="hero-top-tags">
+        <span class="pill green">BOARD VER 2.1.4</span>
+        <span class="pill yellow">SNAPSHOT: NOVEMBER 2005</span>
+        <span class="pill blue">OFFICIAL TESTER &amp; RESIDENT BOARD</span>
+      </div>
+
+      <h1 class="game-title forum-main-title"
+          data-en="Shenzhen Interactive — Official Message Board"
+          data-zh="深圳市互動軟體 — 官方討論區存檔">
+        Shenzhen Interactive — Official Message Board
+      </h1>
+      <p class="game-subtitle"
+         data-en="Technical Support, v1.0.4 Bug Reports &amp; Happydale Acres Resident Discussions"
+         data-zh="技術支援、v1.0.4 錯誤回報與快樂谷莊園鎮民交流區">
+        Technical Support, v1.0.4 Bug Reports &amp; Happydale Acres Resident Discussions
+      </p>
+
+      <div class="board-stats-bar">
+        <span><strong>Status:</strong> LOCKED (Read-Only)</span>
+        <span>|</span>
+        <span><strong>Archived Threads:</strong> 4</span>
+        <span>|</span>
+        <span><strong>Active Mods:</strong> SI_Admin, Dev_Lin</span>
+      </div>
+    </header>
+
+    <!-- Thread Directory View (Visible by default) -->
+    <section id="boardDirectory" class="window-card">
+      <div class="window-titlebar">
+        <span>📂 <span data-en="Board Index: Happydale Acres (v1.0.4)" data-zh="討論區目錄：快樂谷莊園 (v1.0.4)">Board Index: Happydale Acres (v1.0.4)</span></span>
+        <span class="window-controls">_ □ ×</span>
+      </div>
+      <div class="window-body">
+        <div class="filter-bar">
+          <span class="filter-label">Filter Category:</span>
+          <button class="xp-btn small-btn filter-btn active" data-filter="all">All Threads (4)</button>
+          <button class="xp-btn small-btn filter-btn" data-filter="bug">Bug Reports</button>
+          <button class="xp-btn small-btn filter-btn" data-filter="general">General Discussion</button>
+        </div>
+
+        <table class="forum-table">
+          <thead>
+            <tr>
+              <th style="width: 44px;">State</th>
+              <th>Topic / Thread Title</th>
+              <th style="width: 130px;">Author</th>
+              <th style="width: 70px;">Replies</th>
+              <th style="width: 145px;">Last Post</th>
+            </tr>
+          </thead>
+          <tbody id="threadListBody">
+            <!-- Thread 1: Pinned Bug Report -->
+            <tr class="thread-row pinned" data-category="bug" data-thread="thread-1">
+              <td class="center-text">PINNED</td>
+              <td>
+                <span class="tag-pill sticky">STICKY</span>
+                <a href="#thread-1" class="thread-link">[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??</a>
+                <div class="thread-sub">Posted in: Technical &amp; Bug Reports (Bug #045)</div>
+              </td>
+              <td><strong>kero_99</strong></td>
+              <td class="center-text">4</td>
+              <td class="date-cell">Nov 14, 2005<br /><span class="muted">03:18 AM</span></td>
+            </tr>
+
+            <!-- Thread 2: Audio / Septyiria Bug -->
+            <tr class="thread-row" data-category="bug" data-thread="thread-2">
+              <td class="center-text">BUG REPORT</td>
+              <td>
+                <span class="tag-pill bug">BUG #088</span>
+                <a href="#thread-2" class="thread-link">No music during Septyiria's Hide &amp; Seek? Only wind/static</a>
+                <div class="thread-sub">Posted in: Audio &amp; Minigame Issues</div>
+              </td>
+              <td><strong>clover_field</strong></td>
+              <td class="center-text">4</td>
+              <td class="date-cell">Nov 16, 2005<br /><span class="muted">11:42 PM</span></td>
+            </tr>
+
+            <!-- Thread 3: Registry / Uninstall & Dummy Core -->
+            <tr class="thread-row" data-category="bug" data-thread="thread-3">
+              <td class="center-text">BUG REPORT</td>
+              <td>
+                <span class="tag-pill bug">BUG #104</span>
+                <a href="#thread-3" class="thread-link">happydale_main.exe still running after uninstall + weird villager dialogue</a>
+                <div class="thread-sub">Posted in: System &amp; Registry Support</div>
+              </td>
+              <td><strong>winxp_tinker</strong></td>
+              <td class="center-text">8</td>
+              <td class="date-cell">Nov 19, 2005<br /><span class="muted">09:05 PM</span></td>
+            </tr>
+
+            <!-- Thread 4: General Discussion / Harmony & Summer Heaven -->
+            <tr class="thread-row" data-category="general" data-thread="thread-4">
+              <td class="center-text">GENERAL DISCUSSION</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-4" class="thread-link">Anyone actually unlocked the Summer Heaven Resort Getaway yet?</a>
+                <div class="thread-sub">Posted in: Gameplay &amp; Harmony Points</div>
+              </td>
+              <td><strong>sunflower_tea</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 21, 2005<br /><span class="muted">04:51 PM</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Thread Reader View (Hidden until a thread is clicked) -->
+    <section id="threadViewer" class="window-card hidden">
+      <div class="window-titlebar">
+        <span id="viewerTitlebar"> User Thread</span>
+        <span class="window-controls">_ □ ×</span>
+      </div>
+      <div class="window-body">
+        <div class="thread-nav-top">
+          <button id="backToBoardBtn" class="xp-btn small-btn">← Back to Thread List</button>
+          <span class="locked-badge"> THREAD LOCKED BY ADMINISTRATOR</span>
+        </div>
+
+        <h2 id="activeThreadHeading" class="active-thread-title">Thread Title</h2>
+        <div id="postsContainer" class="posts-container">
+          <!-- Posts injected dynamically by forum.js -->
+        </div>
+
+        <div class="thread-nav-bottom">
+          <button id="backToBoardBtnBottom" class="xp-btn small-btn">← Back to Thread List</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>
+        &copy; 2005 Shenzhen Interactive (深圳市互動軟體). All Rights Reserved. |
+        Forum Archive Mirror — Read-Only Preservation Snapshot.
+      </p>
+      <p class="footer-sub">
+        Happydale Acres v1.0.4 — A Forever Home That Never Closes.
+      </p>
+    </footer>
+  </div>
+
+  <!-- Retro Windows XP Pop-up Modal -->
+  <div id="xpModalOverlay" class="modal-overlay hidden">
+    <div class="xp-modal">
+      <div class="window-titlebar">
+        <span id="modalTitle">Archive Notice</span>
+        <button id="closeModalBtn" class="close-x">×</button>
+      </div>
+      <div class="window-body" id="modalContent"></div>
+      <div class="modal-footer">
+        <button id="modalOkBtn" class="xp-btn">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/WelcomeHome/js/forum.js"></script>
+</body>
+</html>
