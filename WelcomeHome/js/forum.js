@@ -312,7 +312,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <p>hi!! quick question about the spot the difference activity :3 sometimes when i get right to the last difference, the two pictures snap back to round 1 like i didn't finish it, even though the timer didn't run out yet...</p>
             <p>it's not super annoying or anything!! i actually like playing it over and over, just wondered if anyone else noticed the board resetting mid-round?</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         },
         {
           author: "小星_Starry",
@@ -339,7 +339,7 @@ document.addEventListener("DOMContentLoaded", () => {
           body: `
             <p>hehe okay good, glad it wasn't just my mouse!! thanks for checking ~*</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         }
       ]
     },
@@ -434,7 +434,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 13, 2005 — 08:40 PM",
           body: `
-            <p>玩 CatNap 安抚小游戏的时候，如果后台开着下载软件，背景音乐会突然拉长变慢，听着有点困又有点怪……大家有遇到音调漂移吗？</p>
+            <p>玩猫眠安抚小游戏的时候，如果后台开着下载软件，背景音乐会突然拉长变慢，听着有点困又有点怪……大家有遇到音调漂移吗？</p>
           `,
           sig: "深圳电信ADSL | Pentium III 1GHz 怀旧机"
         },
@@ -469,7 +469,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <p>hey! earlier when i walked past the dock, kris didn't say much like usual, and susie kept looking out toward the fog instead of joking around ._.</p>
             <p>maybe it's just scripted idle lines for the new build, or maybe i caught them right when their routine was ending? it felt a little quiet compared to usual.</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         },
         {
           author: "kero_99",
@@ -508,7 +508,7 @@ document.addEventListener("DOMContentLoaded", () => {
           body: `
             <p>yeah, probably just idle lines!! thanks everyone ~*</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         }
       ]
     },
@@ -617,7 +617,7 @@ document.addEventListener("DOMContentLoaded", () => {
           body: `
             <p>oh!! i saw a date like that too when i checked the bulletin board in the afternoon... it made me feel a little weird seeing future dates already written down like they were already decided.</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         },
         {
           author: "winxp_tinker",
@@ -709,7 +709,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <p>wait... node 03 is my spot-the-difference corner?? why would there be an "echo" on it...?</p>
             <p>sorry, that probably sounds silly!! i just don't like the word "echo" when it repeats things you already said...</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         },
         {
           author: "pale_candle_05",
@@ -830,7 +830,7 @@ document.addEventListener("DOMContentLoaded", () => {
             <p>oh!! sorry, i didn't mean to confuse anyone!! i just found an old link while looking for cozy winter games late one night, and the town felt really familiar right away...</p>
             <p>it's really quiet here when everyone else is asleep, so i don't mind staying a little longer ~*</p>
           `,
-          sig: "1225 ☆ winter lights &amp; cozy mornings"
+          sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         }
       ]
     }
