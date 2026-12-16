@@ -693,7 +693,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 12:18 AM",
           body: `
-            <p>while checking why my window popped back up earlier, i spotted <code>ECHO_NODE_05</code> in a background status line right next to Noelle's spot-the-difference routine. is "Echo" just the internal codename for Dummy Core v4?</p>
+            <p>while checking why my window popped back up earlier, i spotted <code>ECHO_NODE_03</code> in a background status line right next to Noelle's spot-the-difference routine. is "Echo" just the internal codename for Dummy Core v4?</p>
           `,
           sig: ".:*~*:._.:*~*:._ WinXP Pro SP2 | Pentium 4 2.4GHz | 512MB DDR _.:*~*:._.:*~*:."
         },
@@ -706,7 +706,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 12:41 AM",
           body: `
-            <p>wait... node 05 is my spot-the-difference corner?? why would there be an "echo" on it...?</p>
+            <p>wait... node 03 is my spot-the-difference corner?? why would there be an "echo" on it...?</p>
             <p>sorry, that probably sounds silly!! i just don't like the word "echo" when it repeats things you already said...</p>
           `,
           sig: "1225 ☆ winter lights &amp; cozy mornings"
@@ -733,8 +733,8 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: true,
           timestamp: "Nov 21, 2005 — 01:15 AM",
           body: `
-            <p>Logged as <strong>Bug #112</strong>. Internal node identifiers such as <code>ECHO_NODE_05</code> are legacy state-mirroring labels used by Dummy Core v4.</p>
-            <button class="clue-trigger" data-clue="bug112">[View Echo_Node_05.trace]</button>
+            <p>Logged as <strong>Bug #112</strong>. Internal node identifiers such as <code>ECHO_NODE_03</code> are legacy state-mirroring labels used by Dummy Core v4.</p>
+            <button class="clue-trigger" data-clue="bug112">[View Echo_Node_03.trace]</button>
           `,
           sig: "Shenzhen Interactive Administration — 深圳市互動軟體"
         }
@@ -896,10 +896,10 @@ NOTE: Attendance checks continue regardless of external host activity.
       `
     },
     bug112: {
-      title: "Echo_Node_05.trace [MIRROR]",
+      title: "Echo_Node_03.trace [MIRROR]",
       html: `
         <pre style="white-space:pre-wrap; font-family:'Courier New', monospace; font-size:11.5px; background:#fff; border:1px solid #999; padding:10px;">
-TARGET: ECHO_NODE_05 (NOELLE_SPOTDIFF)
+TARGET: ECHO_NODE_03 (NOELLE_SPOTDIFF)
 STATE_MIRROR: ACTIVE
 PROMPT_ECHO: "What did you say right before the board reset?"
         </pre>
