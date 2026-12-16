@@ -682,7 +682,7 @@ document.addEventListener("DOMContentLoaded", () => {
     },
 
     "thread-14": {
-      title: "Dummy Core v4 log says 'ECHO_NODE_05' — is that a debug string?",
+      title: "Dummy Core v4 log says 'ECHO_NODE_03' — is that a debug string?",
       posts: [
         {
           author: "kero_99",
