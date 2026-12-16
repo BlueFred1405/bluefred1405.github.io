@@ -295,6 +295,483 @@ document.addEventListener("DOMContentLoaded", () => {
           sig: "Shenzhen Interactive Administration — 深圳市互動軟體"
         }
       ]
+    },
+
+    "thread-5": {
+      title: "does anyone else feel like spot the difference resets weirdly??",
+      posts: [
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 10, 2005 — 07:55 PM",
+          body: `
+            <p>hi!! quick question about the spot the difference activity :3 sometimes when i get right to the last difference, the two pictures snap back to round 1 like i didn't finish it, even though the timer didn't run out yet...</p>
+            <p>it's not super annoying or anything!! i actually like playing it over and over, just wondered if anyone else noticed the board resetting mid-round?</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        },
+        {
+          author: "小星_Starry",
+          region: "繁中 / TW",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 53,
+          isStaff: false,
+          timestamp: "Nov 10, 2005 — 08:19 PM",
+          body: `
+            <p>我有遇過一次！畫面閃一下就跳回第一關，害我愣了一下還以為自己點錯 &gt;&lt;</p>
+            <p>不過再玩一次好像也滿順的，沒有當機。</p>
+          `,
+          sig: "每天準時上線找羊爸種花～ 🌻"
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 10, 2005 — 08:47 PM",
+          body: `
+            <p>hehe okay good, glad it wasn't just my mouse!! thanks for checking ~*</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        }
+      ]
+    },
+
+    "thread-6": {
+      title: "Cabin wallpaper keeps changing back to plain white overnight",
+      posts: [
+        {
+          author: "阿哲_HK05",
+          region: "繁中 / HK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 68,
+          isStaff: false,
+          timestamp: "Nov 11, 2005 — 10:40 PM",
+          body: `
+            <p>昨天花了好幾個小時存和諧點數換了花紋壁紙，結果今天早上開起來又變回全白牆壁 = =</p>
+            <p>有人知道存檔是不是沒寫入嗎？每次重設都要重新擺一次家具超累的 orz</p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!"
+        },
+        {
+          author: "winxp_tinker",
+          region: "EN / CA",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 89,
+          isStaff: false,
+          timestamp: "Nov 11, 2005 — 11:02 PM",
+          body: `
+            <p>check if your cabin save file is marked read-only or if you closed the window with the red X instead of saving at the Town Hall board. happened to my rug twice.</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: 19 Days ]"
+        },
+        {
+          author: "Dev_Lin",
+          region: "STAFF / CN",
+          rank: "Shenzhen Interactive QA",
+          joined: "Aug 2005",
+          postsCount: 164,
+          isStaff: true,
+          timestamp: "Nov 11, 2005 — 11:19 PM",
+          body: `
+            <p>Logged as <strong>Bug #052</strong>. Certain interior customization states revert during midnight maintenance passes if the user exits before daily ledger sync completes.</p>
+          `,
+          sig: "Shenzhen Interactive QA Team — 深圳市互動軟體"
+        }
+      ]
+    },
+
+    "thread-7": {
+      title: "Best gifts / crops for Asgore & Toriel's garden plot?",
+      posts: [
+        {
+          author: "小星_Starry",
+          region: "繁中 / TW",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 53,
+          isStaff: false,
+          timestamp: "Nov 12, 2005 — 04:15 PM",
+          body: `
+            <p>想請問大家，羊爸跟 Toriel 每天早上在花園的時候，送哪種花或茶葉好感度加最多呀？我送了兩次小雛菊他們都笑得很開心～</p>
+          `,
+          sig: "每天準時上線找羊爸種花～ 🌻"
+        },
+        {
+          author: "sunflower_tea",
+          region: "EN / SG",
+          rank: "Senior Tester",
+          joined: "Sep 2005",
+          postsCount: 113,
+          isStaff: false,
+          timestamp: "Nov 12, 2005 — 05:30 PM",
+          body: `
+            <p>golden tea leaves + morning watering gives the biggest boost!! Toriel usually shares a sweet storytime tip right after and Asgore gives extra Harmony Points ^^</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
+        }
+      ]
+    },
+
+    "thread-8": {
+      title: "CatNap lullaby minigame audio stretches / slows down on XP",
+      posts: [
+        {
+          author: "沉默的猫_SZ",
+          region: "简中 / CN",
+          rank: "Closed Beta Tester",
+          joined: "Aug 2005",
+          postsCount: 138,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 08:40 PM",
+          body: `
+            <p>玩 CatNap 安抚小游戏的时候，如果后台开着下载软件，背景音乐会突然拉长变慢，听着有点困又有点怪……大家有遇到音调漂移吗？</p>
+          `,
+          sig: "深圳电信ADSL | Pentium III 1GHz 怀旧机"
+        },
+        {
+          author: "clover_field",
+          region: "EN / UK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 27,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 09:12 PM",
+          body: `
+            <p>yes!! whenever CPU usage spikes on my old PC the lullaby stretches out like a slow tape. actually kinda fits the sleepy vibe until it loops for 10 minutes straight lol</p>
+          `,
+          sig: "~* Happydale Acres Plot #07 *~ | IE 6.0"
+        }
+      ]
+    },
+
+    "thread-9": {
+      title: "did kris & susie say anything strange near the dock today?",
+      posts: [
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 08:50 PM",
+          body: `
+            <p>hey! earlier when i walked past the dock, kris didn't say much like usual, and susie kept looking out toward the fog instead of joking around ._.</p>
+            <p>maybe it's just scripted idle lines for the new build, or maybe i caught them right when their routine was ending? it felt a little quiet compared to usual.</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        },
+        {
+          author: "kero_99",
+          region: "EN / US",
+          rank: "Closed Beta Tester",
+          joined: "Sep 2005",
+          postsCount: 42,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 09:18 PM",
+          body: `
+            <p>yeah susie has a few lines near the water that sound way more serious than her normal stuff. probably leftover test dialogue from an earlier build.</p>
+          `,
+          sig: ".:*~*:._.:*~*:._ WinXP Pro SP2 | Pentium 4 2.4GHz | 512MB DDR _.:*~*:._.:*~*:."
+        },
+        {
+          author: "阿哲_HK05",
+          region: "繁中 / HK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 68,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 09:41 PM",
+          body: `
+            <p>我昨天在碼頭邊也看到他們站著不動，看久了還滿安靜的。</p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!"
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 10:04 PM",
+          body: `
+            <p>yeah, probably just idle lines!! thanks everyone ~*</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        }
+      ]
+    },
+
+    "thread-10": {
+      title: "1024x768 fullscreen leaves a black border around the edges",
+      posts: [
+        {
+          author: "winxp_tinker",
+          region: "EN / CA",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 89,
+          isStaff: false,
+          timestamp: "Nov 17, 2005 — 07:10 PM",
+          body: `
+            <p>running at 1024x768 60Hz on a CRT monitor and fullscreen centers with a thin black frame around the outside. is the game locked to an internal aspect ratio?</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: 19 Days ]"
+        },
+        {
+          author: "Dev_Lin",
+          region: "STAFF / CN",
+          rank: "Shenzhen Interactive QA",
+          joined: "Aug 2005",
+          postsCount: 164,
+          isStaff: true,
+          timestamp: "Nov 17, 2005 — 07:55 PM",
+          body: `
+            <p>Logged as <strong>Bug #079</strong>. The v1.0.4 renderer uses a fixed internal viewport to preserve UI alignment across CRT display modes.</p>
+          `,
+          sig: "Shenzhen Interactive QA Team — 深圳市互動軟體"
+        }
+      ]
+    },
+
+    "thread-11": {
+      title: "Where to buy the v1.0.4 CD-ROM / manual in HK or SZ?",
+      posts: [
+        {
+          author: "阿哲_HK05",
+          region: "繁中 / HK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 68,
+          isStaff: false,
+          timestamp: "Nov 18, 2005 — 01:50 PM",
+          body: `
+            <p>請問香港旺角這邊有實體光碟版跟說明書嗎？想收一份完整的盒裝留念，順便看有沒有附贈地圖。</p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!"
+        },
+        {
+          author: "沉默的猫_SZ",
+          region: "简中 / CN",
+          rank: "Closed Beta Tester",
+          joined: "Aug 2005",
+          postsCount: 138,
+          isStaff: false,
+          timestamp: "Nov 18, 2005 — 02:18 PM",
+          body: `
+            <p>深圳这边主要是测试盘和内部刻录批次，正式版流通量很少。建议先用官网客户端下载包就够了。</p>
+          `,
+          sig: "深圳电信ADSL | Pentium III 1GHz 怀旧机"
+        },
+        {
+          author: "SI_Admin",
+          region: "ADMIN / CN",
+          rank: "Forum Administrator",
+          joined: "Aug 2005",
+          postsCount: 310,
+          isStaff: true,
+          timestamp: "Nov 18, 2005 — 02:40 PM",
+          body: `
+            <p>Distribution of Happydale Acres v1.0.4 is managed directly through Shenzhen Interactive's official channels. Please avoid unverified third-party discs.</p>
+          `,
+          sig: "Shenzhen Interactive Administration — 深圳市互動軟體"
+        }
+      ]
+    },
+
+    "thread-12": {
+      title: "Mr. Magnus's Town Hall ledger shows dates after Dec 2005?",
+      posts: [
+        {
+          author: "pale_candle_05",
+          region: "EN / MY",
+          rank: "Archival Lurker",
+          joined: "Sep 2005",
+          postsCount: 20,
+          isStaff: false,
+          timestamp: "Nov 18, 2005 — 10:55 PM",
+          body: `
+            <p>when i inspected the Town Hall notice board text file in the cache, some of the scheduled resident check-ins had dates past December 2005—like it assumes the town stays running indefinitely even after everyone stops logging in.</p>
+          `,
+          sig: "1514MHz | quiet nights | no reply needed"
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 18, 2005 — 11:20 PM",
+          body: `
+            <p>oh!! i saw a date like that too when i checked the bulletin board in the afternoon... it made me feel a little weird seeing future dates already written down like they were already decided.</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        },
+        {
+          author: "winxp_tinker",
+          region: "EN / CA",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 89,
+          isStaff: false,
+          timestamp: "Nov 18, 2005 — 11:39 PM",
+          body: `
+            <p>probably just hardcoded placeholder strings from when they tested the calendar loop. still creepy though.</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: 19 Days ]"
+        },
+        {
+          author: "Dev_Lin",
+          region: "STAFF / CN",
+          rank: "Shenzhen Interactive QA",
+          joined: "Aug 2005",
+          postsCount: 164,
+          isStaff: true,
+          timestamp: "Nov 18, 2005 — 11:58 PM",
+          body: `
+            <p>Logged as <strong>Bug #094</strong>. Calendar rollovers past Q4 2005 use default loop strings in the v1.0.4 build.</p>
+            <button class="clue-trigger" data-clue="bug094">[Inspect Ledger_Rollover_094.txt]</button>
+          `,
+          sig: "Shenzhen Interactive QA Team — 深圳市互動軟體"
+        }
+      ]
+    },
+
+    "thread-13": {
+      title: "Lambert's campfire stories—did anyone get the night dialogue?",
+      posts: [
+        {
+          author: "sunflower_tea",
+          region: "EN / SG",
+          rank: "Senior Tester",
+          joined: "Sep 2005",
+          postsCount: 113,
+          isStaff: false,
+          timestamp: "Nov 20, 2005 — 07:45 PM",
+          body: `
+            <p>i visited Lambert by the campfire around evening and he talked about keeping the lantern lit when the valley gets misty. does he have a second set of lines later at night?</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
+        },
+        {
+          author: "小星_Starry",
+          region: "繁中 / TW",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 53,
+          isStaff: false,
+          timestamp: "Nov 20, 2005 — 08:22 PM",
+          body: `
+            <p>我有遇過一次！火光變暗的時候他講話會比較慢，不過還滿有露營氣氛的～</p>
+          `,
+          sig: "每天準時上線找羊爸種花～ 🌻"
+        }
+      ]
+    },
+
+    "thread-14": {
+      title: "Dummy Core v4 log says 'ECHO_NODE_05' — is that a debug string?",
+      posts: [
+        {
+          author: "kero_99",
+          region: "EN / US",
+          rank: "Closed Beta Tester",
+          joined: "Sep 2005",
+          postsCount: 42,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 12:18 AM",
+          body: `
+            <p>while checking why my window popped back up earlier, i spotted <code>ECHO_NODE_05</code> in a background status line right next to Noelle's spot-the-difference routine. is "Echo" just the internal codename for Dummy Core v4?</p>
+          `,
+          sig: ".:*~*:._.:*~*:._ WinXP Pro SP2 | Pentium 4 2.4GHz | 512MB DDR _.:*~*:._.:*~*:."
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Sep 2005",
+          postsCount: 58,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 12:41 AM",
+          body: `
+            <p>wait... node 05 is my spot-the-difference corner?? why would there be an "echo" on it...?</p>
+            <p>sorry, that probably sounds silly!! i just don't like the word "echo" when it repeats things you already said...</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        },
+        {
+          author: "pale_candle_05",
+          region: "EN / MY",
+          rank: "Archival Lurker",
+          joined: "Sep 2005",
+          postsCount: 20,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 01:02 AM",
+          body: `
+            <p>same registry tree as <code>HKLM\\SOFTWARE\\Arrania\\Echo</code> from Bug #104. whatever "Echo" does, it mirrors state across sessions.</p>
+          `,
+          sig: "1514MHz | quiet nights | no reply needed"
+        },
+        {
+          author: "SI_Admin",
+          region: "ADMIN / CN",
+          rank: "Forum Administrator",
+          joined: "Aug 2005",
+          postsCount: 310,
+          isStaff: true,
+          timestamp: "Nov 21, 2005 — 01:15 AM",
+          body: `
+            <p>Logged as <strong>Bug #112</strong>. Internal node identifiers such as <code>ECHO_NODE_05</code> are legacy state-mirroring labels used by Dummy Core v4.</p>
+            <button class="clue-trigger" data-clue="bug112">[View Echo_Node_05.trace]</button>
+          `,
+          sig: "Shenzhen Interactive Administration — 深圳市互動軟體"
+        }
+      ]
+    },
+
+    "thread-15": {
+      title: "[ARCHIVE NOTICE] Final v1.0.4 build freeze & board lock",
+      posts: [
+        {
+          author: "SI_Admin",
+          region: "ADMIN / CN",
+          rank: "Forum Administrator",
+          joined: "Aug 2005",
+          postsCount: 310,
+          isStaff: true,
+          timestamp: "Nov 22, 2005 — 05:10 PM",
+          body: `
+            <p>Attention Happydale Acres community / 快樂谷莊園社群公告：</p>
+            <p>Following the finalization of <strong>Happydale Acres v1.0.4</strong>, this forum is transitioning into a permanent read-only archive. All resident records remain synchronized under the current build.</p>
+          `,
+          sig: "Shenzhen Interactive Administration — 深圳市互動軟體"
+        },
+        {
+          author: "sunflower_tea",
+          region: "EN / SG",
+          rank: "Senior Tester",
+          joined: "Sep 2005",
+          postsCount: 113,
+          isStaff: false,
+          timestamp: "Nov 22, 2005 — 06:00 PM",
+          body: `
+            <p>thanks for keeping the board up so we can still look back at everyone's notes ^^ see y'all around the valley!</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
+        }
+      ]
     }
   };
 
@@ -344,6 +821,26 @@ FESTIVAL: SUMMER_HEAVEN_RESORT_GETAWAY
 COMPLETION: 25% (4 / 16 NODES SYNCHRONIZED)
 RETURN_FERRY_SCHEDULE: NONE
 NOTE: "Summer Heaven" is not an island expansion. It is the final synchronization state.
+        </pre>
+      `
+    },
+    bug094: {
+      title: "Ledger_Rollover_094.txt [EXCERPT]",
+      html: `
+        <pre style="white-space:pre-wrap; font-family:'Courier New', monospace; font-size:11.5px; background:#fff; border:1px solid #999; padding:10px;">
+CALENDAR_BOUND: 2005-12-31
+POST_BOUND_MODE: INFINITE_CYCLE
+NOTE: Attendance checks continue regardless of external host activity.
+        </pre>
+      `
+    },
+    bug112: {
+      title: "Echo_Node_05.trace [MIRROR]",
+      html: `
+        <pre style="white-space:pre-wrap; font-family:'Courier New', monospace; font-size:11.5px; background:#fff; border:1px solid #999; padding:10px;">
+TARGET: ECHO_NODE_05 (NOELLE_SPOTDIFF)
+STATE_MIRROR: ACTIVE
+PROMPT_ECHO: "What did you say right before the board reset?"
         </pre>
       `
     }
