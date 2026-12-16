@@ -68,9 +68,9 @@
       <div class="window-body">
         <div class="filter-bar">
           <span class="filter-label">Filter Category:</span>
-          <button class="xp-btn small-btn filter-btn active" data-filter="all">All Threads (4)</button>
-          <button class="xp-btn small-btn filter-btn" data-filter="bug">Bug Reports</button>
-          <button class="xp-btn small-btn filter-btn" data-filter="general">General Discussion</button>
+          <button class="xp-btn small-btn filter-btn active" data-filter="all">All Threads (15)</button>
+          <button class="xp-btn small-btn filter-btn" data-filter="bug">Bug Reports (8)</button>
+          <button class="xp-btn small-btn filter-btn" data-filter="general">General Discussion (7)</button>
         </div>
 
         <table class="forum-table">
@@ -78,15 +78,14 @@
             <tr>
               <th style="width: 44px;">State</th>
               <th>Topic / Thread Title</th>
-              <th style="width: 130px;">Author</th>
+              <th style="width: 135px;">Author</th>
               <th style="width: 70px;">Replies</th>
               <th style="width: 145px;">Last Post</th>
             </tr>
           </thead>
           <tbody id="threadListBody">
-            <!-- Thread 1: Pinned Bug Report -->
             <tr class="thread-row pinned" data-category="bug" data-thread="thread-1">
-              <td class="center-text">PINNED</td>
+              <td class="center-text">📌</td>
               <td>
                 <span class="tag-pill sticky">STICKY</span>
                 <a href="#thread-1" class="thread-link">[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??</a>
@@ -97,9 +96,8 @@
               <td class="date-cell">Nov 14, 2005<br /><span class="muted">03:18 AM</span></td>
             </tr>
 
-            <!-- Thread 2: Audio / Septyiria Bug -->
             <tr class="thread-row" data-category="bug" data-thread="thread-2">
-              <td class="center-text">BUG REPORT</td>
+              <td class="center-text">🔊</td>
               <td>
                 <span class="tag-pill bug">BUG #088</span>
                 <a href="#thread-2" class="thread-link">No music during Septyiria's Hide &amp; Seek? Only wind/static</a>
@@ -110,30 +108,160 @@
               <td class="date-cell">Nov 16, 2005<br /><span class="muted">11:42 PM</span></td>
             </tr>
 
-            <!-- Thread 3: Registry / Uninstall & Dummy Core -->
             <tr class="thread-row" data-category="bug" data-thread="thread-3">
-              <td class="center-text">BUG REPORT</td>
+              <td class="center-text">⚠️</td>
               <td>
                 <span class="tag-pill bug">BUG #104</span>
-                <a href="#thread-3" class="thread-link">happydale_main.exe still running after uninstall + weird villager dialogue</a>
+                <a href="#thread-3" class="thread-link">'Arrania' registry key + weird Way of the Eternal Light text??</a>
                 <div class="thread-sub">Posted in: System &amp; Registry Support</div>
               </td>
               <td><strong>winxp_tinker</strong></td>
-              <td class="center-text">8</td>
-              <td class="date-cell">Nov 19, 2005<br /><span class="muted">09:05 PM</span></td>
+              <td class="center-text">6</td>
+              <td class="date-cell">Nov 19, 2005<br /><span class="muted">10:11 PM</span></td>
             </tr>
 
-            <!-- Thread 4: General Discussion / Harmony & Summer Heaven -->
             <tr class="thread-row" data-category="general" data-thread="thread-4">
-              <td class="center-text">GENERAL DISCUSSION</td>
+              <td class="center-text">🌴</td>
               <td>
                 <span class="tag-pill general">GENERAL</span>
-                <a href="#thread-4" class="thread-link">Anyone actually unlocked the Summer Heaven Resort Getaway yet?</a>
+                <a href="#thread-4" class="thread-link">Why is the Summer Heaven Resort Getaway still stuck at 25% funded??</a>
                 <div class="thread-sub">Posted in: Gameplay &amp; Harmony Points</div>
               </td>
               <td><strong>sunflower_tea</strong></td>
               <td class="center-text">3</td>
               <td class="date-cell">Nov 21, 2005<br /><span class="muted">04:51 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-5">
+              <td class="center-text">❄️</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-5" class="thread-link">does anyone else feel like spot the difference resets weirdly??</a>
+                <div class="thread-sub">Posted in: Gameplay &amp; Minigames</div>
+              </td>
+              <td><strong>holidaygirl1225</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 10, 2005<br /><span class="muted">08:47 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="bug" data-thread="thread-6">
+              <td class="center-text">💾</td>
+              <td>
+                <span class="tag-pill bug">BUG #052</span>
+                <a href="#thread-6" class="thread-link">Cabin wallpaper keeps changing back to plain white overnight</a>
+                <div class="thread-sub">Posted in: Technical &amp; Bug Reports</div>
+              </td>
+              <td><strong>阿哲_HK05</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 11, 2005<br /><span class="muted">11:19 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-7">
+              <td class="center-text">🌻</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-7" class="thread-link">Best gifts / crops for Asgore &amp; Toriel's garden plot?</a>
+                <div class="thread-sub">Posted in: Tips, Guides &amp; Harmony</div>
+              </td>
+              <td><strong>小星_Starry</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 12, 2005<br /><span class="muted">05:30 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="bug" data-thread="thread-8">
+              <td class="center-text">💤</td>
+              <td>
+                <span class="tag-pill bug">BUG #067</span>
+                <a href="#thread-8" class="thread-link">CatNap lullaby minigame audio stretches / slows down on XP</a>
+                <div class="thread-sub">Posted in: Audio &amp; Minigame Issues</div>
+              </td>
+              <td><strong>沉默的猫_SZ</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 13, 2005<br /><span class="muted">09:12 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-9">
+              <td class="center-text">📝</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-9" class="thread-link">did kris &amp; susie say anything strange near the dock today?</a>
+                <div class="thread-sub">Posted in: Resident Dialogue &amp; Lore</div>
+              </td>
+              <td><strong>holidaygirl1225</strong></td>
+              <td class="center-text">4</td>
+              <td class="date-cell">Nov 15, 2005<br /><span class="muted">10:04 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="bug" data-thread="thread-10">
+              <td class="center-text">🖥️</td>
+              <td>
+                <span class="tag-pill bug">BUG #079</span>
+                <a href="#thread-10" class="thread-link">1024x768 fullscreen leaves a black border around the edges</a>
+                <div class="thread-sub">Posted in: Display &amp; Graphics Support</div>
+              </td>
+              <td><strong>winxp_tinker</strong></td>
+              <td class="center-text">2</td>
+              <td class="date-cell">Nov 17, 2005<br /><span class="muted">07:55 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-11">
+              <td class="center-text">💿</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-11" class="thread-link">Where to buy the v1.0.4 CD-ROM / manual in HK or SZ?</a>
+                <div class="thread-sub">Posted in: Release &amp; Retail Info</div>
+              </td>
+              <td><strong>阿哲_HK05</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 18, 2005<br /><span class="muted">02:40 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="bug" data-thread="thread-12">
+              <td class="center-text">🕯️</td>
+              <td>
+                <span class="tag-pill bug">BUG #094</span>
+                <a href="#thread-12" class="thread-link">Mr. Magnus's Town Hall ledger shows dates after Dec 2005?</a>
+                <div class="thread-sub">Posted in: Technical &amp; Bug Reports</div>
+              </td>
+              <td><strong>pale_candle_05</strong></td>
+              <td class="center-text">4</td>
+              <td class="date-cell">Nov 18, 2005<br /><span class="muted">11:58 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-13">
+              <td class="center-text">🏕️</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-13" class="thread-link">Lambert's campfire stories—did anyone get the night dialogue?</a>
+                <div class="thread-sub">Posted in: Gameplay &amp; Harmony Points</div>
+              </td>
+              <td><strong>sunflower_tea</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 20, 2005<br /><span class="muted">08:22 PM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="bug" data-thread="thread-14">
+              <td class="center-text">⚙️</td>
+              <td>
+                <span class="tag-pill bug">BUG #112</span>
+                <a href="#thread-14" class="thread-link">Dummy Core v4 log says "ECHO_NODE_05" — is that a debug string?</a>
+                <div class="thread-sub">Posted in: System &amp; Registry Support</div>
+              </td>
+              <td><strong>kero_99</strong></td>
+              <td class="center-text">4</td>
+              <td class="date-cell">Nov 21, 2005<br /><span class="muted">01:15 AM</span></td>
+            </tr>
+
+            <tr class="thread-row" data-category="general" data-thread="thread-15">
+              <td class="center-text">📌</td>
+              <td>
+                <span class="tag-pill general">GENERAL</span>
+                <a href="#thread-15" class="thread-link">[ARCHIVE NOTICE] Final v1.0.4 build freeze &amp; board lock</a>
+                <div class="thread-sub">Posted in: Announcements &amp; Preservation</div>
+              </td>
+              <td><strong>SI_Admin</strong></td>
+              <td class="center-text">3</td>
+              <td class="date-cell">Nov 22, 2005<br /><span class="muted">06:00 PM</span></td>
             </tr>
           </tbody>
         </table>
