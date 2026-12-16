@@ -772,6 +772,67 @@ document.addEventListener("DOMContentLoaded", () => {
           sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
         }
       ]
+    },
+    "thread-16": {
+      title: "wait... is holidaygirl1225 playing as Noelle or did she join after beta closed??",
+      posts: [
+        {
+          author: "winxp_tinker",
+          region: "EN / CA",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 90,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 02:04 AM",
+          body: `
+            <p>ok maybe i'm just sleep deprived from the 2am window lockup, but has anyone else noticed <strong>holidaygirl1225</strong>'s posts?? she keeps talking about "my spot-the-difference corner" like she's literally standing in Plot #05 next to Noelle ._.</p>
+            <p>plus i don't remember seeing her handle on the closed beta roster back in September when Shenzhen Interactive stopped handing out CD-ROM keys. how did you even find this game so late in the test cycle lol</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: BROKEN ]"
+        },
+        {
+          author: "阿哲_HK05",
+          region: "繁中 / HK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 69,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 02:19 AM",
+          body: `
+            <p>對欸！！我前幾天看她在問 Spot the Difference 重置的時候就覺得怪怪的，口氣跟遊戲裡那個穿毛衣的小鹿NPC一模一樣 = =</p>
+            <p>而且十一月才進來的新帳號怎麼會有 v1.0.4 的安裝檔？官網下載連結上禮拜不是就撤掉了嗎 orz</p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!"
+        },
+        {
+          author: "pale_candle_05",
+          region: "EN / MY",
+          rank: "Archival Lurker",
+          joined: "Sep 2005",
+          postsCount: 21,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 02:37 AM",
+          body: `
+            <p>check her post timestamps. every single one of them is either right before midnight or right after the <code>ECHO_NODE_05</code> trace fires.</p>
+            <p>she didn't download an installer from the front page. something in the mirror pulled her in—or she was already looking for a quiet place where nobody asks questions.</p>
+          `,
+          sig: "1514MHz | quiet nights | no reply needed"
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Nov 2005",
+          postsCount: 59,
+          isStaff: false,
+          timestamp: "Nov 21, 2005 — 03:12 AM",
+          body: `
+            <p>oh!! sorry, i didn't mean to confuse anyone!! i just found an old link while looking for cozy winter games late one night, and the town felt really familiar right away...</p>
+            <p>it's really quiet here when everyone else is asleep, so i don't mind staying a little longer ~*</p>
+          `,
+          sig: "1225 ☆ winter lights &amp; cozy mornings"
+        }
+      ]
     }
   };
 
