@@ -402,7 +402,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 12, 2005 — 04:15 PM",
           body: `
-            <p>想請問大家，羊爸跟 Toriel 每天早上在花園的時候，送哪種花或茶葉好感度加最多呀？我送了兩次小雛菊他們都笑得很開心～</p>
+            <p>想請問大家，羊爸跟羊媽每天早上在花園的時候，送哪種花或茶葉好感度加最多呀？我送了兩次小雛菊他們都笑得很開心～</p>
           `,
           sig: "每天準時上線找羊爸種花～ 🌻"
         },
