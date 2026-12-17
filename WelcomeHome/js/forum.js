@@ -813,7 +813,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 02:37 AM",
           body: `
-            <p>check her post timestamps. every single one of them is either right before midnight or right after the <code>ECHO_NODE_05</code> trace fires.</p>
+            <p>check her post timestamps. every single one of them is either right before midnight or right after the <code>ECHO_NODE_03</code> trace fires.</p>
             <p>she didn't download an installer from the front page. something in the mirror pulled her in—or she was already looking for a quiet place where nobody asks questions.</p>
           `,
           sig: "1514MHz | quiet nights | no reply needed"
