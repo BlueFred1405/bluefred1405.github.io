@@ -785,7 +785,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 02:04 AM",
           body: `
-            <p>ok maybe i'm just sleep deprived from the 2am window lockup, but has anyone else noticed <strong>holidaygirl1225</strong>'s posts?? she keeps talking about "my spot-the-difference corner" like she's literally standing in Plot #05 next to Noelle ._.</p>
+            <p>ok maybe i'm just sleep deprived from the 2am window lockup, but has anyone else noticed <strong>holidaygirl1225</strong>'s posts?? she keeps talking about "my spot-the-difference corner" like she's literally standing in Plot #03 next to Noelle ._.</p>
             <p>plus i don't remember seeing her handle on the closed beta roster back in September when Shenzhen Interactive stopped handing out CD-ROM keys. how did you even find this game so late in the test cycle lol</p>
           `,
           sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: BROKEN ]"
