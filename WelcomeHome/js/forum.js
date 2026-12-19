@@ -402,7 +402,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 12, 2005 — 04:15 PM",
           body: `
-            <p>想請問大家，羊爸跟羊媽每天早上在花園的時候，送哪種花或茶葉好感度加最多呀？我送了兩次小雛菊他們都笑得很開心～</p>
+            <p>想請問大家，羊爸跟 Toriel 每天早上在花園的時候，送哪種花或茶葉好感度加最多呀？我送了兩次小雛菊他們都笑得很開心～</p>
           `,
           sig: "每天準時上線找羊爸種花～ 🌻"
         },
@@ -785,7 +785,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 02:04 AM",
           body: `
-            <p>ok maybe i'm just sleep deprived from the 2am window lockup, but has anyone else noticed <strong>holidaygirl1225</strong>'s posts?? she keeps talking about "my spot-the-difference corner" like she's literally standing in Plot #03 next to Noelle ._.</p>
+            <p>ok maybe i'm just sleep deprived from the 2am window lockup, but has anyone else noticed <strong>holidaygirl1225</strong>'s posts?? she keeps talking about "my spot-the-difference corner" like she's literally standing in Plot #05 next to Noelle ._.</p>
             <p>plus i don't remember seeing her handle on the closed beta roster back in September when Shenzhen Interactive stopped handing out CD-ROM keys. how did you even find this game so late in the test cycle lol</p>
           `,
           sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: BROKEN ]"
@@ -813,7 +813,7 @@ document.addEventListener("DOMContentLoaded", () => {
           isStaff: false,
           timestamp: "Nov 21, 2005 — 02:37 AM",
           body: `
-            <p>check her post timestamps. every single one of them is either right before midnight or right after the <code>ECHO_NODE_03</code> trace fires.</p>
+            <p>check her post timestamps. every single one of them is either right before midnight or right after the <code>ECHO_NODE_05</code> trace fires.</p>
             <p>she didn't download an installer from the front page. something in the mirror pulled her in—or she was already looking for a quiet place where nobody asks questions.</p>
           `,
           sig: "1514MHz | quiet nights | no reply needed"
@@ -833,7 +833,165 @@ document.addEventListener("DOMContentLoaded", () => {
           sig: "<a href=\"holidaygirl1225-blog774.html\" style=\"color:inherit; text-decoration:none;\">1225 ☆ winter lights &amp; cozy mornings</a>"
         }
       ]
-    }
+    },
+    "thread-17": {
+      title: "[GUIDE] How to keep the game from lagging on Pentium III / 256MB RAM?",
+      posts: [
+        {
+          author: "沉默的猫_SZ",
+          region: "简中 / CN",
+          rank: "Closed Beta Tester",
+          joined: "Aug 2005",
+          postsCount: 139,
+          isStaff: false,
+          timestamp: "Nov 11, 2005 — 06:14 PM",
+          body: `
+            <p>帮还在用老机器跑测试的兄弟们整理一下优化经验：</p>
+            <p>1. 桌面壁纸换成纯色，关掉 Windows XP 的 Luna 蓝色主题，切回“Windows 经典”模式，能省下不少内存。<br/>
+               2. 后台把 Winamp 的可视化特效关掉，实在卡的话把桌面颜色质量调成 16 位色。<br/>
+               3. 平时白天 Dummy Core v4 占用其实很低，基本稳定在 3% 左右——就是每天快到零点的时候硬盘灯会狂闪十几秒，属于正常现象，别强退就行。</p>
+          `,
+          sig: "深圳电信ADSL | Pentium III 1GHz 怀旧机"
+        },
+        {
+          author: "winxp_tinker",
+          region: "EN / CA",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 91,
+          isStaff: false,
+          timestamp: "Nov 11, 2005 — 07:02 PM",
+          body: `
+            <p>good list!! turning off desktop shadows and setting the swap file to a fixed 512MB helped a ton on my buddy's old machine too.</p>
+            <p>can confirm the midnight disk thrashing though, sounds like my hard drive is writing a whole novel at 11:59 PM lol</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: BROKEN ]"
+        },
+        {
+          author: "kero_99",
+          region: "EN / US",
+          rank: "Closed Beta Tester",
+          joined: "Sep 2005",
+          postsCount: 43,
+          isStaff: false,
+          timestamp: "Nov 11, 2005 — 07:28 PM",
+          body: `
+            <p>thanks for this! disabling Winamp skins stopped the stuttering during the morning town walk. wish i could turn off that midnight sync lag too though ^^;</p>
+          `,
+          sig: ".:*~*:._.:*~*:._ WinXP Pro SP2 | Pentium 4 2.4GHz | 512MB DDR _.:*~*:._.:*~*:."
+        }
+      ]
+    },
+
+    "thread-18": {
+      title: "Who's your favorite villager to talk to first thing in the morning?",
+      posts: [
+        {
+          author: "clover_field",
+          region: "EN / UK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 28,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 11:05 AM",
+          body: `
+            <p>just a fun thread since everyone's been busy hunting bugs lately ^^ who do you guys always say hi to first when you load in?</p>
+            <p>i always run straight past Plot #07 to see CatNap before his morning nap, his sleepy dialogue is honestly the cutest thing in the whole build :3</p>
+          `,
+          sig: "~* Happydale Acres Plot #07 *~ | IE 6.0"
+        },
+        {
+          author: "小星_Starry",
+          region: "繁中 / TW",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 54,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 11:32 AM",
+          body: `
+            <p>絕對是羊爸跟羊媽呀！！每天早上過去幫他們澆水，羊媽都會說今天天氣很好、記得吃早餐之類的話，聽了心情就超好的～ 🌻</p>
+          `,
+          sig: "每天準時上線找羊爸種花～ 🌻"
+        },
+        {
+          author: "sunflower_tea",
+          region: "EN / SG",
+          rank: "Senior Tester",
+          joined: "Sep 2005",
+          postsCount: 114,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 12:10 PM",
+          body: `
+            <p>seconding Asgore &amp; Toriel! I basically have a morning loop: water the garden, grab a tea leaf, check the Town Hall board, then wave at everyone along the path ^^</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
+        },
+        {
+          author: "holidaygirl1225",
+          region: "EN / US",
+          rank: "Resident Member",
+          joined: "Nov 2005",
+          postsCount: 60,
+          isStaff: false,
+          timestamp: "Nov 13, 2005 — 01:04 PM",
+          body: `
+            <p>i usually just stand outside Plot #03 for a minute and listen to the music box tune before walking around... everyone always waves right away, which is really nice ~*</p>
+          `,
+          sig: `<a href="holidaygirl1225-blog774.html" style="color:inherit; text-decoration:none;">1225 ☆ winter lights &amp; cozy mornings</a>`
+        }
+      ]
+    },
+
+    "thread-19": {
+      title: "Custom cabin furniture showcase! Post your screenshots (ImageShack/Photobucket)",
+      posts: [
+        {
+          author: "阿哲_HK05",
+          region: "繁中 / HK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 70,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 04:22 PM",
+          body: `
+            <p>壁紙還沒重置之前趕快截了兩張我的小屋！！花了好久才湊齊整套木頭書架跟小檯燈，大家也來曬一下房間吧～</p>
+            <p style="font-family:'Courier New', monospace; font-size:11px; color:#666; border:1px dashed #aaa; padding:6px; background:#f4f4f4;">
+              [IMG] http://img42.imageshack.us/img42/8810/happydale_cabin05_hk.jpg — Image Unavailable (Host Expired)
+            </p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!"
+        },
+        {
+          author: "clover_field",
+          region: "EN / UK",
+          rank: "Resident Member",
+          joined: "Oct 2005",
+          postsCount: 29,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 04:49 PM",
+          body: `
+            <p>aww that wooden bookshelf looks so cozy!! here's mine with the green rug and little windowsill plant ^^</p>
+            <p style="font-family:'Courier New', monospace; font-size:11px; color:#666; border:1px dashed #aaa; padding:6px; background:#f4f4f4;">
+              [IMG] http://i19.photobucket.com/albums/b204/clover_field/plot07_morning.png — Bandwith Exceeded / File Not Found
+            </p>
+          `,
+          sig: "~* Happydale Acres Plot #07 *~ | IE 6.0"
+        },
+        {
+          author: "sunflower_tea",
+          region: "EN / SG",
+          rank: "Senior Tester",
+          joined: "Sep 2005",
+          postsCount: 115,
+          isStaff: false,
+          timestamp: "Nov 15, 2005 — 05:17 PM",
+          body: `
+            <p>omg you guys both have way nicer rugs than me :P mine is still the starter cabin layout with three potted sunflowers lined up by the door lol</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL"
+        }
+      ]
+    },
   };
 
   // Hidden ARG Technical Artifacts attached to staff posts
@@ -869,7 +1027,7 @@ NOTE: Do not patch NODE_07. He prefers when they cannot hear him approaching.
 "PersistenceMode"=dword:00000001
 "AllowDeparture"=dword:00000000
 "ResidentStatus"="BOUND_FOREVER"
-"LiturgyRef"="WAY_OF_THE_ETERNAL_LIGHT // TILL_DEATH_DO_US_PART"
+"LiturgyRef"="TILL_DEATH_DO_US_PART"
 // SYSTEM ACL: Read/Delete denied to local user.
         </pre>
       `
@@ -944,7 +1102,7 @@ PROMPT_ECHO: "What did you say right before the board reset?"
     const thread = threadsData[threadId];
     if (!thread) return;
 
-    viewerTitlebar.textContent = `📄 Viewing Thread — ${threadId.toUpperCase()}`;
+    viewerTitlebar.textContent = `Viewing Thread — ${threadId.toUpperCase()}`;
     activeThreadHeading.textContent = thread.title;
     postsContainer.innerHTML = "";
 
@@ -953,7 +1111,11 @@ PROMPT_ECHO: "What did you say right before the board reset?"
       postEl.className = "post-box";
       postEl.innerHTML = `
         <div class="post-author-col ${post.isStaff ? "staff" : ""}">
-          <div class="author-name">${post.author}</div>
+          <div class="author-name">
+            <a href="profile.html?user=${encodeURIComponent(post.author)}" style="color:inherit; text-decoration:none;">
+            ${post.author}
+            </a>
+          </div>
           <div class="region-badge">${post.region}</div>
           <div class="author-rank">${post.rank}</div>
           <div class="author-meta">
