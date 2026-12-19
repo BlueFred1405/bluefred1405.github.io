@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Profile — Shenzhen Interactive Archive</title>
+  <link rel="stylesheet" href="/WelcomeHome/css/style.css" />
+  <style>
+    .profile-breadcrumb {
+      background: #f2f8ed;
+      border: 1px solid #8ab874;
+      border-radius: 4px;
+      padding: 6px 12px;
+      margin-bottom: 14px;
+      font-size: 12px;
+      color: #2f5422;
+    }
+
+    .profile-breadcrumb a {
+      color: #1c590c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .profile-breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (max-width: 720px) {
+      .profile-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .si-avatar-box {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 10px auto;
+      background: #e9f5e1;
+      border: 2px solid #6ba64e;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      overflow: hidden;
+    }
+
+    .si-avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .si-username {
+      font-size: 20px;
+      color: #1c4d0e;
+      margin-bottom: 4px;
+      word-break: break-word;
+    }
+
+    .si-rank-pill {
+      display: inline-block;
+      background: #dcf2ce;
+      border: 1px solid #7ab55c;
+      color: #1f4f10;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 2px 8px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .si-rank-pill.staff {
+      background: #ffe3e3;
+      border-color: #d98282;
+      color: #8b1e1e;
+    }
+
+    .profile-stats-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 12px;
+      border-top: 1px solid #c3deb4;
+    }
+
+    .profile-stats-table th,
+    .profile-stats-table td {
+      padding: 6px 4px;
+      border-bottom: 1px dashed #d3e6c8;
+      vertical-align: top;
+    }
+
+    .profile-stats-table th {
+      color: #2c571d;
+      width: 44%;
+    }
+
+    .bio-section-text {
+      font-size: 13px;
+      line-height: 1.65;
+      color: #1e2b1c;
+    }
+
+    .bio-section-text p {
+      margin-bottom: 10px;
+    }
+
+    .sig-preview {
+      margin-top: 12px;
+      padding: 8px 10px;
+      background: #f5fbf0;
+      border-top: 1px dashed #9ec488;
+      font-size: 11.5px;
+      color: #3f5737;
+    }
+
+    .recent-posts-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 12.5px;
+    }
+
+    .recent-posts-list li {
+      padding: 7px 6px;
+      border-bottom: 1px dashed #d3e6c8;
+    }
+
+    .recent-posts-list li:last-child {
+      border-bottom: none;
+    }
+
+    .recent-posts-list a {
+      color: #1c590c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .recent-posts-list a:hover {
+      text-decoration: underline;
+    }
+
+    .muted-note {
+      font-size: 11px;
+      color: #5b6e56;
+    }
+
+    .si-status-box {
+      background: #172118;
+      color: #c8f2c2;
+      font-family: "Courier New", monospace;
+      font-size: 11.5px;
+      padding: 8px 10px;
+      border-radius: 3px;
+      margin-top: 10px;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top 2005 Publisher Utility Bar -->
+  <div class="publisher-bar">
+    <div class="publisher-left">
+      <span class="badge-2005">SI MEMBER DIRECTORY</span>
+      <span>SHENZHEN INTERACTIVE / 深圳市互動軟體 &copy; 2005</span>
+    </div>
+    <div class="publisher-right">
+      <a href="forum.html" class="xp-btn small-btn" style="text-decoration: none;">← Back to Forum</a>
+      <a href="index.html" class="xp-btn small-btn" style="text-decoration: none;">Portal Home</a>
+    </div>
+  </div>
+
+  <!-- Scrolling News Ticker -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">ARCHIVE NOTICE:</div>
+    <marquee behavior="scroll" direction="left" scrollamount="4">
+      ★ Shenzhen Interactive Community Board — Read-Only Member Snapshot (November 2005) ★ Private Messaging &amp; Account Editing Disabled ★
+    </marquee>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="profile-breadcrumb">
+      <a href="index.html">Happydale Portal</a> &raquo;
+      <a href="forum.html">Archive Forum</a> &raquo;
+      <strong id="crumbUser">Member Profile</strong>
+    </div>
+
+    <main class="profile-grid">
+      <!-- Left Column: Avatar & Account Stats -->
+      <aside class="window-card">
+        <div class="window-titlebar">
+          <span>SI Member Card</span>
+          <span class="window-controls">_ □ ×</span>
+        </div>
+        <div class="window-body center-text">
+          <div class="si-avatar-box" id="profileAvatar"><img src="images/default-icon.jpg" alt="default-icon" /></div>
+          <h1 class="si-username" id="profileName">[Unknown]</h1>
+          <div class="si-rank-pill" id="profileRank">[Unknown]</div>
+
+          <table class="profile-stats-table">
+            <tbody>
+              <tr>
+                <th>Region:</th>
+                <td id="profileRegion">—</td>
+              </tr>
+              <tr>
+                <th>Joined:</th>
+                <td id="profileJoined">—</td>
+              </tr>
+              <tr>
+                <th>Total Posts:</th>
+                <td id="profilePosts">—</td>
+              </tr>
+              <tr>
+                <th>Last Active:</th>
+                <td id="profileLastActive">—</td>
+              </tr>
+              <tr>
+                <th>Build Version:</th>
+                <td id="profileBuild">v1.0.4</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="si-status-box" id="profileStatusBox">[STATUS] ARCHIVED_READ_ONLY</div>
+        </div>
+      </aside>
+
+      <!-- Right Column: Bio, Signature & Recent Forum Activity -->
+      <div style="display: flex; flex-direction: column; gap: 16px;">
+        <section class="window-card">
+          <div class="window-titlebar">
+            <span> About This Member</span>
+            <span class="window-controls">_ □ ×</span>
+          </div>
+          <div class="window-body bio-section-text">
+            <div id="profileBio">
+              <p>This member record is either incomplete or was cleared during the November 2005 archive freeze.</p>
+            </div>
+            <div class="sig-preview">
+              <strong>Forum Signature:</strong>
+              <div id="profileSig" style="margin-top: 4px;">—</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="window-card">
+          <div class="window-titlebar">
+            <span> Archived Forum Activity</span>
+            <span class="window-controls">X</span>
+          </div>
+          <div class="window-body">
+            <ul class="recent-posts-list" id="profileActivity">
+              <li class="muted-note">No indexed threads recorded for this account.</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        &copy; 2005 Shenzhen Interactive (深圳市互動軟體). All Rights Reserved. |
+        Community Member Directory Snapshot.
+      </p>
+      <p class="footer-sub">
+        Happydale Acres v1.0.4 — Read-Only Board Archive.
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const memberProfiles = {
+        "holidaygirl1225": {
+          displayName: "holidaygirl1225",
+          avatar: `<img src="images/holidaygirl-icon.gif" alt="holidaygirl1225-icon" />`,
+          rank: "Resident Member",
+          isStaff: false,
+          region: "EN / US",
+          joined: "Nov 2005",
+          postsCount: 59,
+          lastActive: "Nov 21, 2005 — 03:12 AM",
+          build: "v1.0.4 (late mirror)",
+          status: "[STATUS] ONLINE // ECHO_NODE_03\n[NOTE] Personal link attached.",
+          bio: `
+            <p>hi!! i mostly play cozy desktop games late at night when i can't sleep :3</p>
+            <p>i found happydale acres pretty recently on an old archive link—it felt weirdly familiar the second i loaded in, so i've been sticking around. if you stop by <strong>plot #03</strong>, come play a round of spot the difference with me ~*</p>
+          `,
+          sig: `<a href="holidaygirl1225-blog774.html" style="color:#1c590c; text-decoration:underline;">1225 ☆ winter lights &amp; cozy mornings</a>`,
+          activity: [
+            { title: "does anyone else feel like spot the difference resets weirdly??", date: "Nov 10, 2005", href: "forum.html#thread-5" },
+            { title: "did kris & susie say anything strange near the dock today?", date: "Nov 15, 2005", href: "forum.html#thread-9" },
+            { title: "Mr. Magnus's Town Hall ledger shows dates after Dec 2005?", date: "Nov 18, 2005", href: "forum.html#thread-12" },
+            { title: "Dummy Core v4 log says 'ECHO_NODE_03' — is that a debug string?", date: "Nov 21, 2005", href: "forum.html#thread-14" },
+            { title: "wait... is holidaygirl1225 playing as Noelle or did she join after beta closed??", date: "Nov 21, 2005", href: "forum.html#thread-16" }
+          ]
+        },
+
+        "kero_99": {
+          displayName: "kero_99",
+          avatar: `<img src="images/kero99-icon.jpg" alt="kero_99-icon" />`,
+          rank: "Closed Beta Tester",
+          isStaff: false,
+          region: "EN / US",
+          joined: "Sep 2005",
+          postsCount: 42,
+          lastActive: "Nov 21, 2005 — 12:18 AM",
+          build: "v1.0.4 (CD-ROM)",
+          status: "[STATUS] OFFLINE // SNAPSHOT_LOCKED",
+          bio: `
+            <p>college freshman trying to finish essays while my desktop sim refuses to minimize after 2am.</p>
+            <p>got my v1.0.4 test disc back in September. mostly here to track window focus bugs and compare notes with other testers.</p>
+          `,
+          sig: ".:*~*:._.:*~*:._ WinXP Pro SP2 | Pentium 4 2.4GHz | 512MB DDR _.:*~*:._.:*~*:.",
+          activity: [
+            { title: "[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??", date: "Nov 14, 2005", href: "forum.html#thread-1" },
+            { title: "did kris & susie say anything strange near the dock today?", date: "Nov 15, 2005", href: "forum.html#thread-9" },
+            { title: "Dummy Core v4 log says 'ECHO_NODE_03' — is that a debug string?", date: "Nov 21, 2005", href: "forum.html#thread-14" }
+          ]
+        },
+
+        "阿哲_HK05": {
+          displayName: "阿哲_HK05",
+          avatar: `<img src="images/ah-zhe-icon.jpg" alt="阿哲_HK05-icon" />`,
+          rank: "Resident Member",
+          isStaff: false,
+          region: "繁中 / HK",
+          joined: "Oct 2005",
+          postsCount: 69,
+          lastActive: "Nov 21, 2005 — 02:19 AM",
+          build: "v1.0.4 (Download)",
+          status: "[STATUS] OFFLINE // MSN_AWAY",
+          bio: `
+            <p>香港玩家，平常放學掛MSN順便開著快樂谷解每日任務。</p>
+            <p>最近都在研究為什麼凌晨兩點視窗會自己跳出來跟壁紙重置的問題，有攻略歡迎交流！</p>
+          `,
+          sig: "快樂谷100%全勤達成中~ ☆ 歡迎加我MSN交流攻略!!",
+          activity: [
+            { title: "[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??", date: "Nov 14, 2005", href: "forum.html#thread-1" },
+            { title: "Cabin wallpaper keeps changing back to plain white overnight", date: "Nov 11, 2005", href: "forum.html#thread-6" },
+            { title: "Where to buy the v1.0.4 CD-ROM / manual in HK or SZ?", date: "Nov 18, 2005", href: "forum.html#thread-11" },
+            { title: "[BUG #104] 'Arrania' registry key + weird Way of the Eternal Light text??", date: "Nov 19, 2005", href: "forum.html#thread-3" },
+            { title: "wait... is holidaygirl1225 playing as Noelle or did she join after beta closed??", date: "Nov 21, 2005", href: "forum.html#thread-16" }
+          ]
+        },
+
+        "winxp_tinker": {
+          displayName: "winxp_tinker",
+          avatar: `<img src="images/winxptinker-icon.jpg" alt="winxp_tinker-icon" />`,
+          rank: "Resident Member",
+          isStaff: false,
+          region: "EN / CA",
+          joined: "Oct 2005",
+          postsCount: 90,
+          lastActive: "Nov 21, 2005 — 02:04 AM",
+          build: "v1.0.4 (Download)",
+          status: "[STATUS] OFFLINE // REGEDIT_LOCKED",
+          bio: `
+            <p>PC hardware hobbyist running WinXP Pro on an old Dell Dimension. I poke around Task Manager, CRT display modes, and registry keys so you don't have to.</p>
+            <p>Currently trying to figure out why Add/Remove Programs won't clear <code>Arrania\\Echo</code>.</p>
+          `,
+          sig: "[ Dell Dimension 4600 | SoundMAX Audio | 100% Harmony Streak: BROKEN ]",
+          activity: [
+            { title: "[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??", date: "Nov 14, 2005", href: "forum.html#thread-1" },
+            { title: "1024x768 fullscreen leaves a black border around the edges", date: "Nov 17, 2005", href: "forum.html#thread-10" },
+            { title: "[BUG #104] 'Arrania' registry key + weird Way of the Eternal Light text??", date: "Nov 19, 2005", href: "forum.html#thread-3" },
+            { title: "wait... is holidaygirl1225 playing as Noelle or did she join after beta closed??", date: "Nov 21, 2005", href: "forum.html#thread-16" }
+          ]
+        },
+
+        "clover_field": {
+          displayName: "clover_field",
+          avatar: `<img src="images/clover_field-icon.jpg" alt="clover_field-icon" />`,
+          rank: "Resident Member",
+          isStaff: false,
+          region: "EN / UK",
+          joined: "Oct 2005",
+          postsCount: 27,
+          lastActive: "Nov 21, 2005 — 04:05 PM",
+          build: "v1.0.4 (Download)",
+          status: "[STATUS] OFFLINE // PLOT_07",
+          bio: `
+            <p>big fan of cozy life sims and cute MIDI soundtracks! my favorite part of the day is checking the garden plots and listening to CatNap's lullaby (when it isn't slowing down on my PC ^^).</p>
+          `,
+          sig: "~* Happydale Acres Plot #07 *~ | IE 6.0",
+          activity: [
+            { title: "CatNap lullaby minigame audio stretches / slows down on XP", date: "Nov 13, 2005", href: "forum.html#thread-8" },
+            { title: "No music during Septyiria's Hide & Seek? Only wind/static", date: "Nov 16, 2005", href: "forum.html#thread-2" },
+            { title: "Why is the Summer Heaven Resort Getaway still stuck at 25% funded??", date: "Nov 21, 2005", href: "forum.html#thread-4" }
+          ]
+        },
+
+        "小星_Starry": {
+          displayName: "小星_Starry",
+          avatar: `<img src="images/starry-icon.jpg" alt="小星_Starry-icon" />`,
+          rank: "Resident Member",
+          isStaff: false,
+          region: "繁中 / TW",
+          joined: "Oct 2005",
+          postsCount: 53,
+          lastActive: "Nov 20, 2005 — 08:22 PM",
+          build: "v1.0.4 (Download)",
+          status: "[STATUS] OFFLINE // GARDEN_ROUTINE",
+          bio: `
+            <p>喜歡可愛畫風跟輕鬆種花的小遊戲～每天最期待早上找羊爸和 Toriel 聊天喝茶！</p>
+            <p>但晚上不太敢一個人去迷霧區找藍熊玩捉迷藏 &gt;&lt;</p>
+          `,
+          sig: "每天準時上線找羊爸種花～ 🌻",
+          activity: [
+            { title: "does anyone else feel like spot the difference resets weirdly??", date: "Nov 10, 2005", href: "forum.html#thread-5" },
+            { title: "Best gifts / crops for Asgore & Toriel's garden plot?", date: "Nov 12, 2005", href: "forum.html#thread-7" },
+            { title: "No music during Septyiria's Hide & Seek? Only wind/static", date: "Nov 16, 2005", href: "forum.html#thread-2" },
+            { title: "Lambert's campfire stories—did anyone get the night dialogue?", date: "Nov 20, 2005", href: "forum.html#thread-13" }
+          ]
+        },
+
+        "sunflower_tea": {
+          displayName: "sunflower_tea",
+          avatar: `<img src="images/default-icon.jpg" alt="default-icon" />`,
+          rank: "Senior Tester",
+          isStaff: false,
+          region: "EN / SG",
+          joined: "Sep 2005",
+          postsCount: 113,
+          lastActive: "Nov 22, 2005 — 06:00 PM",
+          build: "v1.0.4 (Beta Key)",
+          status: "[STATUS] OFFLINE // HARMONY_ACTIVE",
+          bio: `
+            <p>long-time tester from Singapore! i keep a notebook of all the villagers' favorite gifts, tea leaves, and campfire timings. hoping the Summer Heaven Resort finally opens once we hit 100%!</p>
+          `,
+          sig: "Gardening with Asgore every morning 🌻 | SingNet ADSL",
+          activity: [
+            { title: "Best gifts / crops for Asgore & Toriel's garden plot?", date: "Nov 12, 2005", href: "forum.html#thread-7" },
+            { title: "No music during Septyiria's Hide & Seek? Only wind/static", date: "Nov 16, 2005", href: "forum.html#thread-2" },
+            { title: "Lambert's campfire stories—did anyone get the night dialogue?", date: "Nov 20, 2005", href: "forum.html#thread-13" },
+            { title: "Why is the Summer Heaven Resort Getaway still stuck at 25% funded??", date: "Nov 21, 2005", href: "forum.html#thread-4" },
+            { title: "[ARCHIVE NOTICE] Final v1.0.4 build freeze & board lock", date: "Nov 22, 2005", href: "forum.html#thread-15" }
+          ]
+        },
+
+        "沉默的猫_SZ": {
+          displayName: "沉默的猫_SZ",
+          avatar: `<img src="images/default2-icon.jpg" alt="default2-icon" />`,
+          rank: "Closed Beta Tester",
+          isStaff: false,
+          region: "简中 / CN",
+          joined: "Aug 2005",
+          postsCount: 138,
+          lastActive: "Nov 19, 2005 — 08:29 PM",
+          build: "v1.0.4 (Internal Disc)",
+          status: "[STATUS] OFFLINE // LOCAL_ARCHIVE",
+          bio: `
+            <p>深圳本地怀旧机玩家，最早拿到测试盘的那一批。</p>
+            <p>平时不太爱水贴，只记录确实能复现的异常。劝大家没事别乱删注册表里的东西。</p>
+          `,
+          sig: "深圳电信ADSL | Pentium III 1GHz 怀旧机",
+          activity: [
+            { title: "CatNap lullaby minigame audio stretches / slows down on XP", date: "Nov 13, 2005", href: "forum.html#thread-8" },
+            { title: "Where to buy the v1.0.4 CD-ROM / manual in HK or SZ?", date: "Nov 18, 2005", href: "forum.html#thread-11" },
+            { title: "[BUG #104] 'Arrania' registry key + weird Way of the Eternal Light text??", date: "Nov 19, 2005", href: "forum.html#thread-3" }
+          ]
+        },
+
+        "pale_candle_05": {
+          displayName: "pale_candle_05",
+          avatar: `<img src="images/pale_candle-icon.jpg" alt="pale_candle_05-icon" />`,
+          rank: "Archival Lurker",
+          isStaff: false,
+          region: "EN / MY",
+          joined: "Sep 2005",
+          postsCount: 21,
+          lastActive: "Nov 21, 2005 — 02:37 AM",
+          build: "v1.0.4 (Mirrored)",
+          status: "[STATUS] OFFLINE // 1514MHz",
+          bio: `
+            <p>just keeping copies of old cache strings and broken links before pages vanish.</p>
+            <p>if you find anything referencing <em>Arrania</em> or <em>Way of the Eternal Light</em>, write it down offline before it goes 404.</p>
+          `,
+          sig: "1514MHz | quiet nights | no reply needed",
+          activity: [
+            { title: "Mr. Magnus's Town Hall ledger shows dates after Dec 2005?", date: "Nov 18, 2005", href: "forum.html#thread-12" },
+            { title: "[BUG #104] 'Arrania' registry key + weird Way of the Eternal Light text??", date: "Nov 19, 2005", href: "forum.html#thread-3" },
+            { title: "Dummy Core v4 log says 'ECHO_NODE_03' — is that a debug string?", date: "Nov 21, 2005", href: "forum.html#thread-14" },
+            { title: "wait... is holidaygirl1225 playing as Noelle or did she join after beta closed??", date: "Nov 21, 2005", href: "forum.html#thread-16" }
+          ]
+        },
+
+        "Dev_Lin": {
+          displayName: "Dev_Lin",
+          avatar: `<img src="images/default4-icon.jpg" alt="default4-icon" />`,
+          rank: "Shenzhen Interactive QA",
+          isStaff: true,
+          region: "STAFF / CN",
+          joined: "Aug 2005",
+          postsCount: 164,
+          lastActive: "Nov 19, 2005 — 10:11 PM",
+          build: "INTERNAL_QA",
+          status: "[STAFF] SHENZHEN INTERACTIVE QA\n[BOARD] READ_ONLY_ARCHIVAL",
+          bio: `
+            <p>Quality Assurance lead for Happydale Acres (快樂谷莊園) international test builds. Please attach error logs rather than modifying files inside <code>\\Happydale\\Data\\</code>.</p>
+          `,
+          sig: "Shenzhen Interactive QA Team — 深圳市互動軟體",
+          activity: [
+            { title: "[KNOWN ISSUE] Window won't minimize / stays on top after 2:00 AM??", date: "Nov 14, 2005", href: "forum.html#thread-1" },
+            { title: "Cabin wallpaper keeps changing back to plain white overnight", date: "Nov 11, 2005", href: "forum.html#thread-6" },
+            { title: "1024x768 fullscreen leaves a black border around the edges", date: "Nov 17, 2005", href: "forum.html#thread-10" },
+            { title: "Mr. Magnus's Town Hall ledger shows dates after Dec 2005?", date: "Nov 18, 2005", href: "forum.html#thread-12" },
+            { title: "[BUG #104] 'Arrania' registry key + weird Way of the Eternal Light text??", date: "Nov 19, 2005", href: "forum.html#thread-3" }
+          ]
+        },
+
+        "SI_Admin": {
+          displayName: "SI_Admin",
+          avatar: `<img src="images/SI_Admin-icon.jpg" alt="SI_Admin-icon" />`,
+          rank: "Forum Administrator",
+          isStaff: true,
+          region: "ADMIN / CN",
+          joined: "Aug 2005",
+          postsCount: 310,
+          lastActive: "Nov 22, 2005 — 05:10 PM",
+          build: "SYSTEM_ADMIN",
+          status: "[ADMIN] BOARD_FROZEN\n[ARCHIVE] NOVEMBER_2005_SNAPSHOT",
+          bio: `
+            <p>Official administration account for the Shenzhen Interactive (深圳市互動軟體) International Community Board.</p>
+            <p>Effective November 22, 2005, this forum is archived in read-only mode. Thank you for making Happydale Acres your forever home.</p>
+          `,
+          sig: "Shenzhen Interactive Administration — 深圳市互動軟體",
+          activity: [
+            { title: "No music during Septyiria's Hide & Seek? Only wind/static", date: "Nov 16, 2005", href: "forum.html#thread-2" },
+            { title: "Where to buy the v1.0.4 CD-ROM / manual in HK or SZ?", date: "Nov 18, 2005", href: "forum.html#thread-11" },
+            { title: "Dummy Core v4 log says 'ECHO_NODE_03' — is that a debug string?", date: "Nov 21, 2005", href: "forum.html#thread-14" },
+            { title: "Why is the Summer Heaven Resort Getaway still stuck at 25% funded??", date: "Nov 21, 2005", href: "forum.html#thread-4" },
+            { title: "[ARCHIVE NOTICE] Final v1.0.4 build freeze & board lock", date: "Nov 22, 2005", href: "forum.html#thread-15" }
+          ]
+        }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const userKey = params.get("user") || "";
+      const profile = memberProfiles[userKey];
+
+      if (!profile) {
+        document.getElementById("crumbUser").textContent = userKey || "Unknown User";
+        document.getElementById("profileName").textContent = userKey || "Unknown User";
+        document.getElementById("profileRank").textContent = "Purged / Unindexed Account";
+        document.getElementById("profileStatusBox").textContent =
+          `[WARN] USER "${userKey || "NULL"}" NOT FOUND IN SNAPSHOT.\n[SYS] Record cleared or pending.`;
+        return;
+      }
+
+      document.title = `${profile.displayName} — SI Member Profile`;
+      document.getElementById("crumbUser").textContent = profile.displayName;
+      document.getElementById("profileAvatar").innerHTML = profile.avatar;
+      document.getElementById("profileName").textContent = profile.displayName;
+
+      const rankEl = document.getElementById("profileRank");
+      rankEl.textContent = profile.rank;
+      if (profile.isStaff) rankEl.classList.add("staff");
+
+      document.getElementById("profileRegion").textContent = profile.region;
+      document.getElementById("profileJoined").textContent = profile.joined;
+      document.getElementById("profilePosts").textContent = profile.postsCount;
+      document.getElementById("profileLastActive").textContent = profile.lastActive;
+      document.getElementById("profileBuild").textContent = profile.build;
+      document.getElementById("profileStatusBox").textContent = profile.status;
+      document.getElementById("profileBio").innerHTML = profile.bio;
+      document.getElementById("profileSig").innerHTML = profile.sig;
+
+      const activityEl = document.getElementById("profileActivity");
+      if (profile.activity && profile.activity.length > 0) {
+        activityEl.innerHTML = profile.activity
+          .map(
+            (item) => `
+              <li>
+                <a href="${item.href}">${item.title}</a><br />
+                <span class="muted-note">Last activity: ${item.date}</span>
+              </li>
+            `
+          )
+          .join("");
+      }
+    });
+  </script>
+</body>
+</html>
